@@ -1,0 +1,23 @@
+h1 {
+  text-align: center;
+  color: #333;
+  font-family: "Arial", sans-serif;
+}
+
+.btn-primary {
+  display: block;
+  margin: 0 auto;
+  width: 200px;
+  padding: 12px 24px;
+  background-color: #6c63ff;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #574fe0;
+}
